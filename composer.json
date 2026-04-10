@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/vicidial-amd-false-positive-reduction",
+    "description": "How to Reduce VICIdial AMD False Positives from 20% to Under 5%",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "amd",
+        "false",
+        "positive",
+        "reduction"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-amd-false-positive-reduction/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialAmdFalsePositiveReduction\\": "src/"
+        }
+    }
+}
